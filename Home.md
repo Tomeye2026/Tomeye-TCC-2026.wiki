@@ -1,4 +1,5 @@
 # Tomeye 
 
 ## Sumário
-### [tecnologia](tec)
+### [TECNOLOGIAS](tec)
+#### [ESTUDO DE CASO](tec)
