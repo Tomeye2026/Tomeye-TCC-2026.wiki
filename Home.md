@@ -1,13 +1,13 @@
 ## 🚀 Navegação Rápida
 
 - 📘 [1. Introdução](1.-INTRODUÇÃO)
-- 💡 [2. ESTUDO DE VIABILIDADE](2.-ESTUDO-DE-VIABILIDADE)
-- 📋 [3. LEVANTAMENTO DE REQUISITOS](3.-TÉCNICAS-DE-LEVANTAMENTO-DE-REQUISITOS)
-- 🎨 [4. PROTOTIPAGEM](4.-PROTOTIPAGEM)
-- 👥 [5. ESTUDO DE CLIENTES](5.-ESTUDO-DE-CLIENTES)
-- 🌾 [6. ÁREA DE ATUAÇÃO](6.-ÁREA-DE-ATUAÇÃO)
-- 📊 [7. CONCORRENTES](7.-CONCORRENTES)
-- ⚖️ [8. LEGISLAÇÃO E ASPECTOS CONTRATUAIS](8.-LEGISLAÇÃO-E-ASPECTOS-CONTRATUAIS)
+- 💡 [2. Estudo de viabilidade](2.-ESTUDO-DE-VIABILIDADE)
+- 📋 [3. Levantamento de Requisitos](3.-TÉCNICAS-DE-LEVANTAMENTO-DE-REQUISITOS)
+- 🎨 [4. Prototipagem](4.-PROTOTIPAGEM)
+- 👥 [5. Estudo de Clientes](5.-ESTUDO-DE-CLIENTES)
+- 🌾 [6. Área de Atuação](6.-ÁREA-DE-ATUAÇÃO)
+- 📊 [7. Concorrentes](7.-CONCORRENTES)
+- ⚖️ [8. Legislação e Aspectos Contratuais](8.-LEGISLAÇÃO-E-ASPECTOS-CONTRATUAIS)
 
 ---
 
