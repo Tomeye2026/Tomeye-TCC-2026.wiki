@@ -54,15 +54,6 @@ A documentação do projeto está organizada nos tópicos abaixo:
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
-
-- 🤖 Inteligência Artificial
-- 📷 Visão Computacional
-- 📱 Aplicação Mobile
-- ☁️ Computação em Nuvem
-- 💾 Banco de Dados
-
----
 
 <div align="center">
 
